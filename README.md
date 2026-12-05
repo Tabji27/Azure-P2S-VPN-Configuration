@@ -1,8 +1,6 @@
 # Azure-P2S-VPN-Configuration
 Hands-on Microsoft Azure project covering Point-to-Site VPN configuration, certificates, VPN Gateway and client connectivity.
 
-# Azure Point to Site (P2S) VPN Configuration
-
 ## Project Overview
 
 This project demonstrates my hands on experience configuring a Point to Site VPN connection in Microsoft Azure.
